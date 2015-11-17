@@ -10,3 +10,7 @@ For using the ontology:
 * address: http://drumbeat.cs.hut.fi/owl/lbdho.ttl
 * concept map: http://drumbeat.cs.hut.fi/public/lbdho.jpg
 
+## SEO - Status Event Ontology
+An ontology for representing status events (in the status sharing use case)
+* address: http://drumbeat.cs.hut.fi/owl/seo.ttl
+* concept map: http://drumbeat.cs.hut.fi/public/seo.jpg
